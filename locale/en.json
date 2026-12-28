@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Click to play",
+    "description": "A play-only conversation tab: each click shows another line from a Markdown text file. Nothing is saved, counted or changed."
+  }
+}

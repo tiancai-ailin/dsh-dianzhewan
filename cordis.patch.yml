@@ -1,0 +1,5 @@
+# 点着玩（会话页签）的插入项。话本在每次请求时从本地 Markdown 现读。
+- insert:
+    - id: dsh-dianzhewan:tab
+      name: dsh-dianzhewan
+      config: {}

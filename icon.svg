@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="点着玩">
+  <rect width="64" height="64" rx="15" fill="#4D6BFE"/>
+  <path d="M14 21.5A7.5 7.5 0 0 1 21.5 14H42.5A7.5 7.5 0 0 1 50 21.5V33.5A7.5 7.5 0 0 1 42.5 41H31.8L24 46.6V41H21.5A7.5 7.5 0 0 1 14 33.5Z" fill="#FFFFFF"/>
+  <circle cx="23" cy="27.5" r="2.7" fill="#4D6BFE"/>
+  <circle cx="32" cy="27.5" r="2.7" fill="#4D6BFE"/>
+  <circle cx="41" cy="27.5" r="2.7" fill="#4D6BFE"/>
+  <path d="M37 37.2 51.6 43l-6 2.2-2.2 6z" fill="#FFD166" stroke="#1B3AC4" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>
